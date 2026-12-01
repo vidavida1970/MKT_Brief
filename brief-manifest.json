@@ -1,39 +1,44 @@
 {
-  "date": "2026-11-30",
-  "title": "AI의 다음 경쟁, 성능에서 통제권으로",
-  "html": "archive/2026-11-30/index.html",
-  "published_url": "https://vidavida1970.github.io/MKT_Brief/archive/2026-11-30/index.html",
-  "thumbnail_html": "assets/og-2026-11-30.html",
-  "thumbnail_background": "assets/og-2026-11-30-background.svg",
-  "og_image_status": "PNG rendered locally; deployment pending",
-  "article_count": 20,
+  "date": "2026-12-02",
+  "title": "AI의 성장, 이제 신뢰가 경쟁력이다",
+  "html": "archive/2026-12-02/index.html",
+  "published_url": "https://vidavida1970.github.io/MKT_Brief/archive/2026-12-02/index.html",
+  "thumbnail_html": "assets/og-2026-12-02.html",
+  "thumbnail_background": "assets/og-2026-12-02-background.svg",
+  "og_image_status": "HTML source published; PNG upload and OG registration pending",
+  "article_count": 28,
   "case_count": 5,
-  "source_status": "selected sources cross-checked; not all supplied articles directly accessible",
+  "source_status": "selected official sources and reporting checked; all article bodies not checked",
   "cases": [
     {
-      "name": "작업 변경 논란, AI 작업의 투명성을 묻다",
-      "source_url": "https://kr.beincrypto.com/charles-hoskinson-claude-ai-censorship-claims/",
-      "related_source_url": "https://www.tokenpost.kr/news/ai/446092"
+      "name": "앤트로픽, 차기 모델보다 안전성 점검을 먼저",
+      "region": "GLOBAL",
+      "source_url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
+      "related_source_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
     },
     {
-      "name": "오픈AI·애플, 기기 경쟁이 법정으로",
-      "source_url": "https://mobile.newsis.com/view/NISX20261129_0003887755",
-      "related_source_url": "https://www.yna.co.kr/amp/view/AKR20261128007300091"
+      "name": "오픈AI, 초지능의 성능과 인간 통제 원칙 제안",
+      "region": "GLOBAL",
+      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "related_source_url": "https://stock.mk.co.kr/news/view/1208791"
     },
     {
-      "name": "프랑스 청년 채용 변화, AI 시대 인재 전략",
-      "source_url": "https://www.hankyung.com/article/202611286280i",
-      "related_source_url": "https://www.banque-france.fr/en/publications-and-statistics/publications/generative-ai-first-changes-labour-market-are-affecting-young-people"
+      "name": "챗GPT 4주년, 한국의 AI 활용 접점 확대",
+      "region": "KR",
+      "source_url": "https://www.yna.co.kr/amp/view/AKR20261130144400017",
+      "related_source_url": "https://www.hankyung.com/article/202611309295g"
     },
     {
-      "name": "Gemini 파일 슬라이싱, 분석 범위를 직접 지정",
-      "source_url": "https://www.youthassembly.kr/news/1054698",
-      "related_source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/"
+      "name": "정부 ‘모두의 AI’, 공공서비스 접근성 확대",
+      "region": "KR",
+      "source_url": "https://www.hani.co.kr/arti/politics/bluehouse/1289984.html",
+      "related_source_url": "https://www.yna.co.kr/view/AKR20261201099700017?section=industry%2Fall"
     },
     {
-      "name": "한국 기업·기관, 랜섬웨어 위험 관리 필요",
-      "source_url": "https://www.yna.co.kr/view/AKR20261128033400017",
-      "related_source_url": "https://www.yna.co.kr/view/AKR20261124138700017?input=1215m"
+      "name": "삼성·구글·젠틀몬스터, AI 안경으로 접점 확장",
+      "region": "KR",
+      "source_url": "https://www.yna.co.kr/amp/view/AKR20261112140300017",
+      "related_source_url": "https://www.ittimes.com/news/articleView.html?idxno=87967"
     }
   ]
 }
