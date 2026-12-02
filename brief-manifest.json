@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-02",
-  "title": "AI의 성장, 이제 신뢰가 경쟁력이다",
-  "html": "archive/2026-12-02/index.html",
-  "published_url": "https://vidavida1970.github.io/MKT_Brief/archive/2026-12-02/index.html",
-  "thumbnail_html": "assets/og-2026-12-02.html",
-  "thumbnail_background": "assets/og-2026-12-02-background.svg",
-  "og_image_status": "HTML source published; PNG upload and OG registration pending",
-  "article_count": 28,
+  "date": "2026-12-03",
+  "title": "AI가 대중화될수록, 운영이 경쟁력이다",
+  "html": "archive/2026-12-03/index.html",
+  "published_url": "https://vidavida1970.github.io/MKT_Brief/archive/2026-12-03/index.html",
+  "thumbnail_html": "assets/og-2026-12-03.html",
+  "thumbnail_background": "assets/og-2026-12-03-background.svg",
+  "og_image_status": "PNG rendered locally; upload pending",
+  "article_count": 24,
   "case_count": 5,
-  "source_status": "selected official sources and reporting checked; all article bodies not checked",
+  "source_status": "selected reporting and official Google announcement cross-checked through search results; article bodies not all accessible",
   "cases": [
     {
-      "name": "앤트로픽, 차기 모델보다 안전성 점검을 먼저",
+      "name": "모두의 AI, 전화·카톡·TV로 접점을 넓히다",
+      "region": "KR",
+      "source_url": "https://www.yna.co.kr/view/AKR20261202047600017",
+      "related_source_url": "https://www.chosun.com/economy/tech_it/2026/12/02/AJ3IUEY2TBGTNLYJQDWHA7ZDOY/"
+    },
+    {
+      "name": "챗GPT, 게임까지 넘어선 모바일 앱 수익",
+      "region": "KR",
+      "source_url": "https://www.yna.co.kr/view/AKR20261202038200017",
+      "related_source_url": "https://www.hankyung.com/article/202612023927i"
+    },
+    {
+      "name": "Gemini 4 Live, 실시간 음성과 번역 확대",
       "region": "GLOBAL",
-      "source_url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
-      "related_source_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "related_source_url": "https://www.unite.ai/ko/google-cuts-gemini-4-live-voice-and-translation-latency/"
     },
     {
-      "name": "오픈AI, 초지능의 성능과 인간 통제 원칙 제안",
+      "name": "AI가 멈춰도 업무는 계속돼야 한다",
       "region": "GLOBAL",
-      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "related_source_url": "https://stock.mk.co.kr/news/view/1208791"
+      "source_url": "https://www.cio.com/article/4255529/ai-%EC%84%9C%EB%B9%84%EC%8A%A4%EA%B0%80-%EB%A9%88%EC%B6%B0%EB%8F%84-%EC%97%85%EB%AC%B4%EB%8A%94-%EA%B3%84%EC%86%8D%EB%90%98%EB%8A%94%EA%B0%80-cio%EA%B0%80-%EC%A4%80%EB%B9%84%ED%95%A0-%ED%94%8C.html",
+      "related_source_url": "https://news.hada.io/topic?id=38206"
     },
     {
-      "name": "챗GPT 4주년, 한국의 AI 활용 접점 확대",
+      "name": "입시 AI 부정행위 논란, 평가 공정성의 과제",
       "region": "KR",
-      "source_url": "https://www.yna.co.kr/amp/view/AKR20261130144400017",
-      "related_source_url": "https://www.hankyung.com/article/202611309295g"
-    },
-    {
-      "name": "정부 ‘모두의 AI’, 공공서비스 접근성 확대",
-      "region": "KR",
-      "source_url": "https://www.hani.co.kr/arti/politics/bluehouse/1289984.html",
-      "related_source_url": "https://www.yna.co.kr/view/AKR20261201099700017?section=industry%2Fall"
-    },
-    {
-      "name": "삼성·구글·젠틀몬스터, AI 안경으로 접점 확장",
-      "region": "KR",
-      "source_url": "https://www.yna.co.kr/amp/view/AKR20261112140300017",
-      "related_source_url": "https://www.ittimes.com/news/articleView.html?idxno=87967"
+      "source_url": "https://www.yna.co.kr/view/AKR20261202095700004?section=issue%2Findex",
+      "related_source_url": "https://news.kbs.co.kr/news/view.do?ncd=8727966"
     }
   ]
 }
