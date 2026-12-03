@@ -5,7 +5,7 @@
   "published_url": "https://vidavida1970.github.io/MKT_Brief/archive/2026-12-03/index.html",
   "thumbnail_html": "assets/og-2026-12-03.html",
   "thumbnail_background": "assets/og-2026-12-03-background.svg",
-  "og_image_status": "PNG rendered locally; upload pending",
+  "og_image_status": "PNG uploaded and OG registered; public delivery and Kakao preview pending",
   "article_count": 24,
   "case_count": 5,
   "source_status": "selected reporting and official Google announcement cross-checked through search results; article bodies not all accessible",
@@ -40,5 +40,7 @@
       "source_url": "https://www.yna.co.kr/view/AKR20261202095700004?section=issue%2Findex",
       "related_source_url": "https://news.kbs.co.kr/news/view.do?ncd=8727966"
     }
-  ]
+  ],
+  "og_image_path": "assets/og-2026-12-03-v2.png",
+  "og_image_url": "https://vidavida1970.github.io/MKT_Brief/assets/og-2026-12-03-v2.png"
 }
