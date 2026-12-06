@@ -1,46 +1,44 @@
 {
-  "date": "2026-12-03",
-  "title": "AI가 대중화될수록, 운영이 경쟁력이다",
-  "html": "archive/2026-12-03/index.html",
-  "published_url": "https://vidavida1970.github.io/MKT_Brief/archive/2026-12-03/index.html",
-  "thumbnail_html": "assets/og-2026-12-03.html",
-  "thumbnail_background": "assets/og-2026-12-03-background.svg",
-  "og_image_status": "PNG uploaded and OG registered; public delivery and Kakao preview pending",
-  "article_count": 24,
+  "date": "2026-12-07",
+  "title": "AI의 경쟁, 규모에서 실질 가치로",
+  "html": "archive/2026-12-07/index.html",
+  "published_url": "https://vidavida1970.github.io/MKT_Brief/archive/2026-12-07/index.html",
+  "thumbnail_html": "assets/og-2026-12-07.html",
+  "thumbnail_background": "assets/og-2026-12-07-background.svg",
+  "og_image_status": "HTML source published; local PNG rendered; PNG upload pending",
+  "article_count": 19,
   "case_count": 5,
-  "source_status": "selected reporting and official Google announcement cross-checked through search results; article bodies not all accessible",
+  "source_status": "selected reporting and official documents cross-checked; not all original articles directly accessible",
   "cases": [
     {
-      "name": "모두의 AI, 전화·카톡·TV로 접점을 넓히다",
-      "region": "KR",
-      "source_url": "https://www.yna.co.kr/view/AKR20261202047600017",
-      "related_source_url": "https://www.chosun.com/economy/tech_it/2026/12/02/AJ3IUEY2TBGTNLYJQDWHA7ZDOY/"
-    },
-    {
-      "name": "챗GPT, 게임까지 넘어선 모바일 앱 수익",
-      "region": "KR",
-      "source_url": "https://www.yna.co.kr/view/AKR20261202038200017",
-      "related_source_url": "https://www.hankyung.com/article/202612023927i"
-    },
-    {
-      "name": "Gemini 4 Live, 실시간 음성과 번역 확대",
+      "name": "오픈AI, 성장의 기준이 수익성으로",
       "region": "GLOBAL",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "related_source_url": "https://www.unite.ai/ko/google-cuts-gemini-4-live-voice-and-translation-latency/"
+      "source_url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "related_source_url": "https://www.chosun.com/economy/tech_it/2026/12/06/45DSIMWTDFFLVIBC55NICXRPMY/"
     },
     {
-      "name": "AI가 멈춰도 업무는 계속돼야 한다",
+      "name": "AI 평가 점수만으로는 충분하지 않다",
       "region": "GLOBAL",
-      "source_url": "https://www.cio.com/article/4255529/ai-%EC%84%9C%EB%B9%84%EC%8A%A4%EA%B0%80-%EB%A9%88%EC%B6%B0%EB%8F%84-%EC%97%85%EB%AC%B4%EB%8A%94-%EA%B3%84%EC%86%8D%EB%90%98%EB%8A%94%EA%B0%80-cio%EA%B0%80-%EC%A4%80%EB%B9%84%ED%95%A0-%ED%94%8C.html",
-      "related_source_url": "https://news.hada.io/topic?id=38206"
+      "source_url": "https://openai.com/index/how-we-measure-alignment/",
+      "related_source_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
     },
     {
-      "name": "입시 AI 부정행위 논란, 평가 공정성의 과제",
+      "name": "공공 AI, 국민의 일상 속 접점을 넓히다",
       "region": "KR",
-      "source_url": "https://www.yna.co.kr/view/AKR20261202095700004?section=issue%2Findex",
-      "related_source_url": "https://news.kbs.co.kr/news/view.do?ncd=8727966"
+      "source_url": "https://www.news1.kr/it-science/internet-platform/6376925",
+      "related_source_url": "https://www.yna.co.kr/view/AKR20261201099700017?input=1195m"
+    },
+    {
+      "name": "국산 AI 앱, 독립 앱을 넘어 서비스 접점 경쟁",
+      "region": "KR",
+      "source_url": "https://www.news1.kr/it-science/internet-platform/6368563",
+      "related_source_url": "https://www.news1.kr/ai-now"
+    },
+    {
+      "name": "비개발자도 현장 문제 해결에 참여",
+      "region": "KR",
+      "source_url": "https://zdnet.co.kr/view/?no=20261206105702",
+      "related_source_url": "https://www.promppy.com/item/3582725"
     }
-  ],
-  "og_image_path": "assets/og-2026-12-03-v2.png",
-  "og_image_url": "https://vidavida1970.github.io/MKT_Brief/assets/og-2026-12-03-v2.png"
+  ]
 }
