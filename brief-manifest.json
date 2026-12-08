@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-08",
-  "title": "AI의 일상화, 연결과 신뢰가 경쟁력이다",
-  "html": "archive/2026-12-08/index.html",
-  "published_url": "https://vidavida1970.github.io/MKT_Brief/archive/2026-12-08/index.html",
-  "thumbnail_html": "assets/og-2026-12-08.html",
-  "thumbnail_background": "assets/og-2026-12-08-background.svg",
-  "og_image_path": "assets/og-2026-12-08-v1.png",
-  "og_image_url": "https://vidavida1970.github.io/MKT_Brief/assets/og-2026-12-08-v1.png",
-  "og_image_sha": "7c538bbdc5bfbb31cc46d7fdb16bee2c4d3aab38",
+  "date": "2026-12-09",
+  "title": "AI의 진화, 정밀함과 책임이 경쟁력이다",
+  "html": "archive/2026-12-09/index.html",
+  "published_url": "https://vidavida1970.github.io/MKT_Brief/archive/2026-12-09/index.html",
+  "thumbnail_html": "assets/og-2026-12-09.html",
+  "thumbnail_background": "assets/og-2026-12-09-background.svg",
+  "og_image_path": "assets/og-2026-12-09-v1.png",
+  "og_image_url": "https://vidavida1970.github.io/MKT_Brief/assets/og-2026-12-09-v1.png",
+  "og_image_sha": "16d0fe31720cfd9cf61da4ea53c16b03f453314a",
   "og_image_status": "PNG uploaded and OG registered; public delivery and Kakao preview pending",
   "article_count": 19,
   "case_count": 5,
-  "source_status": "selected official sources and reporting cross-checked; full article access incomplete",
+  "source_status": "selected official announcements and reporting cross-checked; full source review incomplete",
   "cases": [
     {
-      "name": "닷생본부, AI를 체험하는 오프라인 접점",
+      "name": "AI 이미지 제작, 정밀한 편집으로 진화",
+      "region": "GLOBAL",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "related_source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+    },
+    {
+      "name": "Claude와 Intuit, 전문 회계 업무 연결",
+      "region": "GLOBAL",
+      "source_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "related_source_url": "https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/"
+    },
+    {
+      "name": "의정부성모병원, 전사 AI 업무혁신 착수",
       "region": "KR",
-      "source_url": "https://www.yna.co.kr/view/AKR20261207025900017?section=industry%2Fall",
-      "related_source_url": "https://openai.com/ko-KR/index/bringing-dots-to-more-people-in-chatgpt/"
+      "source_url": "https://www.mt.co.kr/policy/2026/12/08/2026120817194948738",
+      "related_source_url": "https://www.asiae.co.kr/article/social-general/2026120818124681517"
     },
     {
-      "name": "한국, 안정적인 AI 컴퓨팅 자원 확보 논의",
+      "name": "AI 활용과 평가 공정성의 경계",
       "region": "KR",
-      "source_url": "https://www.yna.co.kr/view/AKR20261207044000017",
-      "related_source_url": "https://www.etnews.com/20261207000092"
+      "source_url": "https://ems.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1356690",
+      "related_source_url": "https://www.yna.co.kr/view/AKR20261208152552002"
     },
     {
-      "name": "AI 연구의 안전성과 책임이 중요해지다",
-      "region": "GLOBAL",
-      "source_url": "https://www.yna.co.kr/view/AKR20261207003251071",
-      "related_source_url": "https://www.yna.co.kr/view/AKR20261206005700091"
-    },
-    {
-      "name": "Gemini, AI 사용 규모가 빠르게 증가",
-      "region": "GLOBAL",
-      "source_url": "https://www.ai-today.kr/20261207001/",
-      "related_source_url": "https://blog.google/intl/ko-kr/company-news/technology/introducing-gemini-4-neon-kr/"
-    },
-    {
-      "name": "손목으로 확장하는 Claude, 서비스 연속성도 중요",
-      "region": "GLOBAL",
-      "source_url": "https://claude.com/ko/changelog/claude-comes-to-apple-watch",
-      "related_source_url": "https://status.claude.com/"
+      "name": "전화와 문자까지 확대되는 생활형 AI",
+      "region": "KR",
+      "source_url": "https://www4.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02233686645674584",
+      "related_source_url": "https://www.hankyung.com/article/202612086141g"
     }
   ]
 }
