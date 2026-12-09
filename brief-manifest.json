@@ -1,47 +1,48 @@
 {
-  "date": "2026-12-09",
-  "title": "AI의 진화, 정밀함과 책임이 경쟁력이다",
-  "html": "archive/2026-12-09/index.html",
-  "published_url": "https://vidavida1970.github.io/MKT_Brief/archive/2026-12-09/index.html",
-  "thumbnail_html": "assets/og-2026-12-09.html",
-  "thumbnail_background": "assets/og-2026-12-09-background.svg",
-  "og_image_path": "assets/og-2026-12-09-v1.png",
-  "og_image_url": "https://vidavida1970.github.io/MKT_Brief/assets/og-2026-12-09-v1.png",
-  "og_image_sha": "16d0fe31720cfd9cf61da4ea53c16b03f453314a",
+  "date": "2026-12-10",
+  "title": "AI 콘텐츠의 경쟁력, 이제 품질과 신뢰다",
+  "html": "archive/2026-12-10/index.html",
+  "published_url": "https://vidavida1970.github.io/MKT_Brief/archive/2026-12-10/index.html",
+  "thumbnail_html": "assets/og-2026-12-10.html",
+  "thumbnail_background": "assets/og-2026-12-10-background.svg",
+  "og_image_path": "assets/og-2026-12-10-v1.png",
+  "og_image_url": "https://vidavida1970.github.io/MKT_Brief/assets/og-2026-12-10-v1.png",
+  "og_image_sha": "e15143608aaa026e90be4b596c778ec3c2242aaf",
   "og_image_status": "PNG uploaded and OG registered; public delivery and Kakao preview pending",
   "article_count": 19,
+  "direct_article_links": 17,
   "case_count": 5,
-  "source_status": "selected official announcements and reporting cross-checked; full source review incomplete",
+  "source_status": "selected official announcements and related reporting checked; full article access incomplete; sensitive story links omitted",
   "cases": [
     {
-      "name": "AI 이미지 제작, 정밀한 편집으로 진화",
+      "name": "나노 바나나 3, 이미지 생성에서 정밀 편집으로",
       "region": "GLOBAL",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "related_source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+      "source_url": "https://blog.google/intl/ko-kr/company-news/technology/nano-banana-3-gemini-app-kr/",
+      "related_source_url": "https://blog.google/intl/ko-kr/company-news/technology/nano-banana-3-kr/"
     },
     {
-      "name": "Claude와 Intuit, 전문 회계 업무 연결",
+      "name": "기업용 Gemini, 업무 환경과 에이전트를 연결",
       "region": "GLOBAL",
-      "source_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
-      "related_source_url": "https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/"
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "related_source_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
     },
     {
-      "name": "의정부성모병원, 전사 AI 업무혁신 착수",
+      "name": "AI 안경, 화면 밖에서 만나는 고객 경험",
       "region": "KR",
-      "source_url": "https://www.mt.co.kr/policy/2026/12/08/2026120817194948738",
-      "related_source_url": "https://www.asiae.co.kr/article/social-general/2026120818124681517"
+      "source_url": "https://www.yna.co.kr/view/AKR20261208156600030?input=1215m",
+      "related_source_url": "https://www.chosun.com/economy/tech_it/2026/12/08/KZJHTCH53VHY3CNVHJG6MASKAM/"
     },
     {
-      "name": "AI 활용과 평가 공정성의 경계",
+      "name": "네이버, 콘텐츠 양보다 검색 품질에 집중",
       "region": "KR",
-      "source_url": "https://ems.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1356690",
-      "related_source_url": "https://www.yna.co.kr/view/AKR20261208152552002"
+      "source_url": "https://www.chosun.com/economy/tech_it/2026/12/09/WCUBVVDWIJBYJDEWJE7H2PUSJ4/",
+      "related_source_url": "https://www.i-boss.co.kr/ab-2877-18640"
     },
     {
-      "name": "전화와 문자까지 확대되는 생활형 AI",
+      "name": "AI 번역 논란, 콘텐츠의 신뢰는 제작 과정에서",
       "region": "KR",
-      "source_url": "https://www4.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02233686645674584",
-      "related_source_url": "https://www.hankyung.com/article/202612086141g"
+      "source_url": "https://www.hankyung.com/article/202612098448i",
+      "related_source_url": "https://www.hani.co.kr/arti/culture/book/1291161.html"
     }
   ]
 }
