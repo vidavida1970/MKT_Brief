@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-24",
+  "title": "관심을 참여로 잇고, AI 활용은 신뢰로 설계하다",
+  "html": "insight/2026-12-24/index.html",
+  "published_url": "https://vidavida1970.github.io/MKT_Brief/insight/2026-12-24/",
+  "og_image_path": "insight/2026-12-24/hero-2026-12-24-v1.png",
+  "og_image_url": "https://vidavida1970.github.io/MKT_Brief/insight/2026-12-24/hero-2026-12-24-v1.png",
+  "cases": [
+    {
+      "name": "경기북부 자치경찰",
+      "region": "KR",
+      "source_url": "https://www.eroun.net/news/articleView.html?idxno=100310",
+      "image_source_url": "https://www.eroun.net/news/articleView.html?idxno=100310",
+      "image_local_path": "insight/2026-12-24/gg.jpg"
+    },
+    {
+      "name": "무신사",
+      "region": "KR",
+      "source_url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63872",
+      "image_source_url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63872",
+      "image_local_path": "insight/2026-12-24/musinsa.jpg"
+    },
+    {
+      "name": "마르스랩스 인터뷰",
+      "region": "KR",
+      "source_url": "https://www.brandbrief.co.kr/site/data/html/2026/12/21/2026122150168.html",
+      "image_source_url": "https://www.brandbrief.co.kr/site/data/html/2026/12/21/2026122150168.html",
+      "image_local_path": "insight/2026-12-24/endo.jpg"
+    },
+    {
+      "name": "오픈애즈",
+      "region": "KR",
+      "source_url": "https://www.openads.co.kr/content/contentDetail?contsId=21853",
+      "image_source_url": "https://www.openads.co.kr/content/contentDetail?contsId=21853",
+      "image_local_path": "insight/2026-12-24/openads.jpg"
+    },
+    {
+      "name": "OpenAI",
+      "region": "GLOBAL",
+      "source_url": "https://openai.com/index/market-beyond-your-means/",
+      "image_source_url": "https://openai.com/index/market-beyond-your-means/",
+      "image_local_path": "insight/2026-12-24/openai.jpg"
+    }
+  ]
+}
