@@ -549,8 +549,8 @@ AI 에이전트의 일감 제안 사례를 전한다. 개별 사례를 일반적
 
 ## 대표 사례 이미지 출처
 
-- 경기북부 자치경찰 청년 서포터즈 5기 수료…3명 순경 공채 합격 · [이미지 출처](https://cdn.eroun.net/news/thumbnail/202612/100310_158901_3349_v150.jpg)
-- 숏폼 마케팅 인터뷰 | 마르스랩스 매출 100억→400억 원 규모 · [이미지 출처](https://image.brandbrief.co.kr/site/data/img/2026/12/21/2026122150168_6.jpg)
+- 경기북부 자치경찰 청년 서포터즈 5기 수료…3명 순경 공채 합격 · [이미지 출처](https://cdn.eroun.net/news/photo/202612/100310_158901_3349.jpg)
+- 숏폼 마케팅 인터뷰 | 마르스랩스 매출 100억→400억 원 규모 · [이미지 출처](https://image.brandbrief.co.kr/site/data/img/2026/12/21/2026122150168_1.jpg)
 - '작품 속으로 들어가는 팝업: 보는 전시에서 푸는 전시로' (넷플릭스 성수 팝업) · [이미지 출처](https://cdn.imweb.me/thumbnail/20261223/035dd1f49a44f.jpg)
 - AI 검색 시대, 우리 홈페이지는 인용될 준비가 됐을까? · [이미지 출처](https://openads-real.s3.amazonaws.com/openadsAdmin/images/contsThumb/AI%20%EA%B0%9C%EC%9A%94%EB%8A%94%20%EC%96%B4%EB%96%A4%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%EB%A5%BC%20%EC%9D%B8%EC%9A%A9%ED%95%A0%EA%B9%8C%20%20%EC%88%9C%EC%9C%84%EB%B3%B4%EB%8B%A4%20%EB%A8%BC%EC%A0%80%20%EB%B3%BC%20%EA%B2%83%EB%93%A4.png)
 - 챗GPT 포 마케팅 출시 · [이미지 출처](https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill)
