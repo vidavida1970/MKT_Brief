@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-25",
+  "title": "화제의 접점을 연결하고, AI 활용은 근거로 설계하다",
+  "html": "index.html",
+  "published_url": "https://vidavida1970.github.io/MKT_Brief/insight/2026-12-25/",
+  "og_image_path": "hero-2026-12-25-v1.png",
+  "og_image_url": "https://vidavida1970.github.io/MKT_Brief/insight/2026-12-25/hero-2026-12-25-v1.png",
+  "cases": [
+    {
+      "name": "울산시·한국디자인진흥원",
+      "region": "KR",
+      "source_url": "https://it.donga.com/110238/",
+      "image_source_url": "https://it.donga.com/media/__sized__/images/2026/12/24/bc1e169b53784ba0-thumbnail-960x540-70.jpg",
+      "image_local_path": "ulsan.jpg"
+    },
+    {
+      "name": "울주군시설관리공단",
+      "region": "KR",
+      "source_url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075639",
+      "image_source_url": "https://cdn.ksilbo.co.kr/news/photo/202612/1075639_653149_249.jpg",
+      "image_local_path": "ulju.jpg"
+    },
+    {
+      "name": "원텍·올리지오",
+      "region": "KR",
+      "source_url": "https://www.fnnews.com/news/202612240908303164",
+      "image_source_url": "https://image.fnnews.com/resource/media/image/2026/12/24/202612240908204529_e.jpg",
+      "image_local_path": "won.jpg"
+    },
+    {
+      "name": "오픈애즈·GEO 분석",
+      "region": "KR",
+      "source_url": "https://www.openads.co.kr/content/contentDetail?contsId=21872",
+      "image_source_url": "https://openads-real.s3.amazonaws.com/openadsAdmin/images/contsThumb/2026%20%EB%B9%99%C2%B7%EA%B5%AC%EA%B8%80%201%ED%8E%98%EC%9D%B4%EC%A7%80%20%E2%80%98GEO%20%EB%8C%80%ED%96%89%EC%82%AC%20%EC%B6%94%EC%B2%9C%E2%80%99%20%EA%B8%80%2015%EA%B0%9C%20%EC%A0%84%EC%88%98%20%ED%95%B4%EB%B6%80%20%20%EC%99%9C%20%EB%AA%A9%EB%A1%9D%EB%A7%88%EB%8B%A4%201%EC%9C%84%EA%B0%80%20%EB%8B%A4%EB%A5%BC%EA%B9%8C.jpg",
+      "image_local_path": "geo.jpg"
+    },
+    {
+      "name": "CeraVe × Dune",
+      "region": "GLOBAL",
+      "source_url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63893",
+      "image_source_url": "https://cdn.the-pr.co.kr/news/photo/202612/63893_97524_2554.jpg",
+      "image_local_path": "cerave.jpg"
+    }
+  ]
+}
