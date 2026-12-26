@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-26",
+  "title": "팬덤은 경험으로 잇고, AI 제안은 근거로 검증하다",
+  "html": "index.html",
+  "published_url": "https://vidavida1970.github.io/MKT_Brief/insight/2026-12-26/",
+  "og_image_path": "hero-2026-12-26-v1.png",
+  "og_image_url": "https://vidavida1970.github.io/MKT_Brief/insight/2026-12-26/hero-2026-12-26-v1.png",
+  "cases": [
+    {
+      "name": "YTN · 공공 유튜브 진단",
+      "region": "KR",
+      "source_url": "https://www.ytn.co.kr/_ln/0115_202612260144233611",
+      "image_source_url": "https://image.ytn.co.kr/general/jpg/2026/1226/202612260144233611_t.jpg",
+      "image_local_path": "ytn.jpg"
+    },
+    {
+      "name": "웅진씽크빅",
+      "region": "KR",
+      "source_url": "https://mobile.newsis.com/view/NISX20261224_0003922421",
+      "image_source_url": "https://img1.newsis.com/2026/12/24/NISI20261224_0002329538_web.jpg",
+      "image_local_path": "woongjin.jpg"
+    },
+    {
+      "name": "오픈서베이 · 서울대 푸드비즈니스랩",
+      "region": "KR",
+      "source_url": "https://ditoday.com/%EC%98%A4%ED%94%88%EC%84%9C%EB%B2%A0%EC%9D%B4-ai-%ED%95%A9%EC%84%B1%EC%86%8C%EB%B9%84%EC%9E%90%EB%A1%9C-%ED%91%B8%EB%93%9C-%EC%8B%A0%EC%83%81-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EC%84%A0/",
+      "image_source_url": "https://ditoday.com/wp-content/uploads/2026/12/ditoday-161044.png",
+      "image_local_path": "survey.jpg"
+    },
+    {
+      "name": "Google · Gemini agent",
+      "region": "GLOBAL",
+      "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "image_source_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300.png",
+      "image_local_path": "google.jpg"
+    },
+    {
+      "name": "YouTube × Amazon",
+      "region": "GLOBAL",
+      "source_url": "https://blog.youtube/news-and-events/youtube-shopping-amazon-creator-affiliates/",
+      "image_source_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/youtube-shopping-amazon.max-1440x810.jpg",
+      "image_local_path": "youtube.jpg"
+    }
+  ]
+}
