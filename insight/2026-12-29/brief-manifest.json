@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-29",
+  "title": "공감은 일상에서 만들고, 성과는 근거로 검증하다",
+  "cases": [
+    {
+      "region": "KR",
+      "name": "공공 유튜브 결산",
+      "source_url": "https://www.openads.co.kr/content/contentDetail?contsId=21918",
+      "image_source_url": "https://www.openads.co.kr/content/contentDetail?contsId=21918",
+      "image_local_path": "case-1.jpg"
+    },
+    {
+      "region": "KR",
+      "name": "잉크닷 주간 집계",
+      "source_url": "https://inkdot.kr/20261204_2/",
+      "image_source_url": "https://inkdot.kr/20261204_2/",
+      "image_local_path": "case-2.jpg"
+    },
+    {
+      "region": "KR",
+      "name": "GS25 치즈 미역국",
+      "source_url": "https://www.yna.co.kr/amp/view/AKR20260917029400030",
+      "image_source_url": "https://www.yna.co.kr/amp/view/AKR20260917029400030",
+      "image_local_path": "case-3.jpg"
+    },
+    {
+      "region": "GLOBAL",
+      "name": "Vaseline Verified",
+      "source_url": "https://www.unilever.com/news/news-search/2026/how-vaseline-turned-verified-hacks-into-new-products-and-partnerships/",
+      "image_source_url": "https://www.unilever.com/news/news-search/2026/how-vaseline-turned-verified-hacks-into-new-products-and-partnerships/",
+      "image_local_path": "case-4.jpg"
+    },
+    {
+      "region": "GLOBAL",
+      "name": "Jordan The Stallion × Blenders",
+      "source_url": "https://blog.youtube/news-and-events/youtube-creators-clio-creator-awards-2026/",
+      "image_source_url": "https://blog.youtube/news-and-events/youtube-creators-clio-creator-awards-2026/",
+      "image_local_path": "case-5.jpg"
+    }
+  ],
+  "html": "index.html",
+  "og_image_path": "hero-2026-12-29-v1.png",
+  "published_url": "https://vidavida1970.github.io/MKT_Brief/insight/2026-12-29/",
+  "og_image_url": "https://vidavida1970.github.io/MKT_Brief/insight/2026-12-29/hero-2026-12-29-v1.png"
+}
