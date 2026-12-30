@@ -1,0 +1,59 @@
+# 2026-12-31 기사·링크 검수
+HTTP 200은 접속 확인이며 기사 주장 전체의 독립 검증을 의미하지 않습니다. YouTube·X 등 접근 제한 자료는 원고 요약으로 표시했습니다.
+96% 감소, 78.6% 검색 감소, 75% 광고 비중은 각각 측정 범위·기간 또는 전망을 확인해야 합니다. 의료·법률 광고 정책과 쿠팡 판매 기준은 공식 최신 문서 확인이 필요합니다.
+| 원문 | 상태 |
+|---|---|
+| <a href="https://www.dailian.co.kr/news/view/1733588/%EB%85%B8%EC%9D%B8%EC%9D%B8%EB%A0%A5%EA%B0%9C%EB%B0%9C%EC%9B%90-%EC%84%B8%EB%8C%80-%EC%95%84%EC%9A%B0%EB%A5%B4%EB%8A%94-%EC%A0%95%EC%B1%85-%ED%99%8D-2026" target="_blank" rel="noopener noreferrer">www.dailian.co.kr ↗</a> | 200 |
+| <a href="https://www.newspim.com/news/view/20261230001090" target="_blank" rel="noopener noreferrer">www.newspim.com ↗</a> | 200 |
+| <a href="https://www.brandbrief.co.kr/site/data/html/2026/12/30/2026123050391.html" target="_blank" rel="noopener noreferrer">www.brandbrief.co.kr ↗</a> | 200 |
+| <a href="https://mobile.newsis.com/view/NISX20261230_0003929812" target="_blank" rel="noopener noreferrer">mobile.newsis.com ↗</a> | 200 |
+| <a href="https://www.i-boss.co.kr/ab-2877-18796" target="_blank" rel="noopener noreferrer">www.i-boss.co.kr ↗</a> | 403 |
+| <a href="https://www.madtimes.co.kr/news/articleList.html" target="_blank" rel="noopener noreferrer">www.madtimes.co.kr ↗</a> | 200 |
+| <a href="https://www.i-boss.co.kr/ab-6141-74781" target="_blank" rel="noopener noreferrer">www.i-boss.co.kr ↗</a> | 403 |
+| <a href="https://sisa-n.com/View.aspx?No=4379301" target="_blank" rel="noopener noreferrer">sisa-n.com ↗</a> | 200 |
+| <a href="https://www.brandbrief.co.kr/site/data/html/2026/12/23/2026122350141.html" target="_blank" rel="noopener noreferrer">www.brandbrief.co.kr ↗</a> | 200 |
+| <a href="https://ditoday.com/%EB%B0%80%EB%A6%AC%EC%9D%98%EC%84%9C%EC%9E%AC%EB%8A%94-%EC%99%9C-%EC%B1%85-%EC%9D%BD%EB%8A%94-%EC%9E%A5%EC%86%8C%EA%B9%8C%EC%A7%80-%EC%B6%94%EC%B2%9C%ED%95%A0%EA%B9%8C/" target="_blank" rel="noopener noreferrer">ditoday.com ↗</a> | 200 |
+| <a href="https://www.the-pr.co.kr/news/articleView.html?idxno=63950" target="_blank" rel="noopener noreferrer">www.the-pr.co.kr ↗</a> | 200 |
+| <a href="https://zdnet.co.kr/view/?no=20261230101618" target="_blank" rel="noopener noreferrer">zdnet.co.kr ↗</a> | 503 |
+| <a href="https://zdnet.co.kr/view/?no=20261230095044" target="_blank" rel="noopener noreferrer">zdnet.co.kr ↗</a> | 503 |
+| <a href="https://www.openads.co.kr/content/contentDetail?contsId=22059" target="_blank" rel="noopener noreferrer">www.openads.co.kr ↗</a> | 200 |
+| <a href="https://www.openads.co.kr/content/contentDetail?contsId=22029" target="_blank" rel="noopener noreferrer">www.openads.co.kr ↗</a> | 200 |
+| <a href="https://www.openads.co.kr/content/contentDetail?contsId=22064" target="_blank" rel="noopener noreferrer">www.openads.co.kr ↗</a> | 200 |
+| <a href="https://www.youtube.com/watch?v=BKx-IREb1yI" target="_blank" rel="noopener noreferrer">www.youtube.com ↗</a> | 429 |
+| <a href="https://www.youtube.com/watch?v=Ghl3sa2D3n0" target="_blank" rel="noopener noreferrer">www.youtube.com ↗</a> | 429 |
+| <a href="https://www.youtube.com/watch?v=OMP9opzr5Eo" target="_blank" rel="noopener noreferrer">www.youtube.com ↗</a> | 429 |
+| <a href="https://www.youtube.com/watch?v=R9y5bbFaoyU" target="_blank" rel="noopener noreferrer">www.youtube.com ↗</a> | 429 |
+| <a href="https://www.youtube.com/watch?v=Hfwfgy6bA8k" target="_blank" rel="noopener noreferrer">www.youtube.com ↗</a> | 429 |
+| <a href="https://www.youtube.com/watch?v=lvWEsPzY0m0" target="_blank" rel="noopener noreferrer">www.youtube.com ↗</a> | 429 |
+| <a href="https://www.youtube.com/watch?v=Ni5NG805B14" target="_blank" rel="noopener noreferrer">www.youtube.com ↗</a> | 429 |
+| <a href="https://www.youtube.com/watch?v=AvTJFtQevrI" target="_blank" rel="noopener noreferrer">www.youtube.com ↗</a> | 429 |
+| <a href="https://www.youtube.com/watch?v=JLBeL_2w1OU" target="_blank" rel="noopener noreferrer">www.youtube.com ↗</a> | 429 |
+| <a href="https://www.youtube.com/watch?v=wdbuL8Oh9LU" target="_blank" rel="noopener noreferrer">www.youtube.com ↗</a> | 429 |
+| <a href="https://x.com/AhmadBukhari97/status/2138001354945909246" target="_blank" rel="noopener noreferrer">x.com ↗</a> | 403 |
+| <a href="https://x.com/Lithos__x/status/2138271129911619944" target="_blank" rel="noopener noreferrer">x.com ↗</a> | 403 |
+| <a href="https://x.com/p1gut/status/2136398789040603511" target="_blank" rel="noopener noreferrer">x.com ↗</a> | 403 |
+| <a href="https://x.com/OpenAIDevs/status/2135893530501685493" target="_blank" rel="noopener noreferrer">x.com ↗</a> | 403 |
+| <a href="https://x.com/AnthropicAI/status/2135847190467641383" target="_blank" rel="noopener noreferrer">x.com ↗</a> | 403 |
+| <a href="https://x.com/ThenewsCom/status/2138193146823729539" target="_blank" rel="noopener noreferrer">x.com ↗</a> | 403 |
+| <a href="https://x.com/netpple/status/2138252833833312400" target="_blank" rel="noopener noreferrer">x.com ↗</a> | 403 |
+| <a href="https://x.com/hangyver/status/2136620930961203510" target="_blank" rel="noopener noreferrer">x.com ↗</a> | 403 |
+| <a href="https://www.threads.com/@yong_____jjang/post/DhXwT36kg3t" target="_blank" rel="noopener noreferrer">www.threads.com ↗</a> | 200 |
+| <a href="https://www.threads.com/@heartnani/post/Dhk1gnZDyAH" target="_blank" rel="noopener noreferrer">www.threads.com ↗</a> | 200 |
+| <a href="https://www.threads.com/@crealwork/post/DhTfBMegPAy" target="_blank" rel="noopener noreferrer">www.threads.com ↗</a> | 200 |
+| <a href="https://www.threads.com/@kym.suh/post/DhUfsIsGXhw" target="_blank" rel="noopener noreferrer">www.threads.com ↗</a> | 200 |
+| <a href="https://www.threads.com/@msdkim0424/post/DhXntLaDEjU" target="_blank" rel="noopener noreferrer">www.threads.com ↗</a> | 200 |
+| <a href="https://www.threads.com/@90s.pm.investing/post/DheT_unk7Mb" target="_blank" rel="noopener noreferrer">www.threads.com ↗</a> | 200 |
+| <a href="https://blog.naver.com/germantr/224536059307" target="_blank" rel="noopener noreferrer">blog.naver.com ↗</a> | 200 |
+| <a href="https://blog.naver.com/ttimes_tv/224536815667" target="_blank" rel="noopener noreferrer">blog.naver.com ↗</a> | 200 |
+| <a href="https://blog.naver.com/wolcheonlab/224537221565" target="_blank" rel="noopener noreferrer">blog.naver.com ↗</a> | 200 |
+| <a href="https://blog.naver.com/aipipeline/224526902965" target="_blank" rel="noopener noreferrer">blog.naver.com ↗</a> | 200 |
+| <a href="https://blog.naver.com/cmore_dev/224536406911" target="_blank" rel="noopener noreferrer">blog.naver.com ↗</a> | 200 |
+| <a href="https://blog.naver.com/event_code/224523546754" target="_blank" rel="noopener noreferrer">blog.naver.com ↗</a> | 200 |
+| <a href="https://blog.naver.com/zhdkffka/224537127406" target="_blank" rel="noopener noreferrer">blog.naver.com ↗</a> | 200 |
+| <a href="https://blog.naver.com/jay0240/224537351391" target="_blank" rel="noopener noreferrer">blog.naver.com ↗</a> | 200 |
+| <a href="https://blog.naver.com/easy-ai-briefing/224536910899" target="_blank" rel="noopener noreferrer">blog.naver.com ↗</a> | 200 |
+| <a href="https://www.mk.co.kr/news/business/12242154" target="_blank" rel="noopener noreferrer">www.mk.co.kr ↗</a> | 403 |
+| <a href="https://gogumafarm.kr/2026-%EC%97%B0%EB%A7%90-%EA%B2%B0%EC%82%B0-%EC%BD%98%ED%85%90%EC%B8%A0-%EB%AA%A8%EC%9D%8C-%ED%94%8C%EB%9E%AB%ED%8F%BC-%EC%82%AC%EB%A1%80%EC%99%80-sns-%EC%9D%B8%EA%B8%B0-%ED%8F%AC%EB%A7%B7/" target="_blank" rel="noopener noreferrer">gogumafarm.kr ↗</a> | 200 |
+| <a href="https://www.dmcreport.co.kr/contentview?dr_code=DMCRPF2026366589" target="_blank" rel="noopener noreferrer">www.dmcreport.co.kr ↗</a> | 200 |
+| <a href="https://aimkt.biz/2026%EB%85%84-%EB%A7%88%EC%BC%80%ED%8C%85-%ED%8A%B8%EB%A0%8C%EB%93%9C-%EB%B3%B4%EA%B3%A0%EC%84%9C-%EC%B4%9D%EC%A0%95%EB%A6%AC/" target="_blank" rel="noopener noreferrer">aimkt.biz ↗</a> | 200 |
+| <a href="https://www.banronbodo.com/news/articleView.html?idxno=31293" target="_blank" rel="noopener noreferrer">www.banronbodo.com ↗</a> | 200 |

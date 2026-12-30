@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-31",
+  "title": "재방문은 경험으로 설계하고, AI 노출은 근거로 점검하다",
+  "cases": [
+    {
+      "region": "KR",
+      "name": "한국노인인력개발원",
+      "source_url": "https://www.newspim.com/news/view/20261230001090",
+      "image_source_url": "https://img.newspim.com/news/2026/12/30/2612301624434960.jpg",
+      "image_local_path": "case-1.jpg"
+    },
+    {
+      "region": "KR",
+      "name": "코바코 × 한국관광공사",
+      "source_url": "https://www.brandbrief.co.kr/site/data/html/2026/12/30/2026123050391.html",
+      "image_source_url": "https://image.brandbrief.co.kr/site/data/img/2026/12/30/2026123050391_0.jpg",
+      "image_local_path": "case-2.jpg"
+    },
+    {
+      "region": "KR",
+      "name": "원텍 올리지오",
+      "source_url": "https://www.news1.kr/bio/healthcare/6397444",
+      "image_source_url": "https://i3n.news1.kr/system/photos/2026/12/24/8279494/high.jpg",
+      "image_local_path": "case-3.jpg"
+    },
+    {
+      "region": "KR",
+      "name": "밀리의서재 밀리플레이스",
+      "source_url": "https://ditoday.com/%EB%B0%80%EB%A6%AC%EC%9D%98%EC%84%9C%EC%9E%AC%EB%8A%94-%EC%99%9C-%EC%B1%85-%EC%9D%BD%EB%8A%94-%EC%9E%A5%EC%86%8C%EA%B9%8C%EC%A7%80-%EC%B6%94%EC%B2%9C%ED%95%A0%EA%B9%8C/",
+      "image_source_url": "https://ditoday.com/wp-content/uploads/2026/12/ditoday-161199-1.jpeg",
+      "image_local_path": "case-4.jpg"
+    },
+    {
+      "region": "GLOBAL",
+      "name": "Spotify Wrapped",
+      "source_url": "https://newsroom.spotify.com/2026-12-02/wrapped-listening-place-sound-status/",
+      "image_source_url": "https://storage.googleapis.com/pr-newsroom-wp/1/2026/wrapped/x3jpbyxv/3.Bass-R.jpg",
+      "image_local_path": "case-5.jpg"
+    }
+  ],
+  "html": "index.html",
+  "og_image_path": "hero-2026-12-31-v1.png",
+  "published_url": "https://vidavida1970.github.io/MKT_Brief/insight/2026-12-31/",
+  "og_image_url": "https://vidavida1970.github.io/MKT_Brief/insight/2026-12-31/hero-2026-12-31-v1.png"
+}
