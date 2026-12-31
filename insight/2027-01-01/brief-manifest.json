@@ -11,8 +11,8 @@
       "region": "KR",
       "source_url": "https://www.hani.co.kr/arti/society/society_general/1294522.html",
       "image_source_url": "https://flexible.img.hani.co.kr/flexible/normal/1200/707/imgdb/original/2026/1231/20261231501999.webp",
-      "image_local_path": "2027-01-01-isaac-toast.jpg",
-      "image_delivery": "attributed-local"
+      "image_local_path": "",
+      "image_delivery": "publisher-hotlink"
     },
     {
       "name": "괴산군 · 할머니의 이중생활",
@@ -27,24 +27,24 @@
       "region": "KR",
       "source_url": "https://www.campaigninsight.co.kr/news/articleView.html?idxno=8440",
       "image_source_url": "https://cdn.campaigninsight.co.kr/news/photo/202612/8440_10970_1117.jpg",
-      "image_local_path": "2027-01-01-resis.jpg",
-      "image_delivery": "attributed-local"
+      "image_local_path": "",
+      "image_delivery": "publisher-hotlink"
     },
     {
       "name": "Shake Shack · Innovation Kitchen",
       "region": "GLOBAL",
       "source_url": "https://sproutsocial.com/insights/future-of-social-media/",
       "image_source_url": "https://media.sproutsocial.com/uploads/2026/12/Shake-Shack-Instagram-post.jpeg",
-      "image_local_path": "2027-01-01-shake-shack.jpg",
-      "image_delivery": "attributed-local"
+      "image_local_path": "",
+      "image_delivery": "publisher-hotlink"
     },
     {
       "name": "Helsinki Airport · Emotional Baggage Drop",
       "region": "GLOBAL",
       "source_url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63954",
       "image_source_url": "https://cdn.the-pr.co.kr/news/photo/202612/63954_97671_511.jpeg",
-      "image_local_path": "2027-01-01-helsinki-airport.jpg",
-      "image_delivery": "attributed-local"
+      "image_local_path": "",
+      "image_delivery": "publisher-hotlink"
     }
   ]
 }
