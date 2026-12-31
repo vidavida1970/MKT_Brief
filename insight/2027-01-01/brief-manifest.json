@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-01",
+  "title": "사람의 경험을 연결하고, AI 접점은 근거로 관리하다",
+  "html": "index.html",
+  "published_url": "https://vidavida1970.github.io/MKT_Brief/insight/2027-01-01/",
+  "og_image_path": "hero-2027-01-01-v1.png",
+  "og_image_url": "https://vidavida1970.github.io/MKT_Brief/insight/2027-01-01/hero-2027-01-01-v1.png",
+  "cases": [
+    {
+      "name": "이삭토스트 × 이순채",
+      "region": "KR",
+      "source_url": "https://www.hani.co.kr/arti/society/society_general/1294522.html",
+      "image_source_url": "https://flexible.img.hani.co.kr/flexible/normal/1200/707/imgdb/original/2026/1231/20261231501999.webp",
+      "image_local_path": "2027-01-01-isaac-toast.jpg",
+      "image_delivery": "attributed-local"
+    },
+    {
+      "name": "괴산군 · 할머니의 이중생활",
+      "region": "KR",
+      "source_url": "https://www.yna.co.kr/view/AKR20260903044800064",
+      "image_source_url": "https://img7.yna.co.kr/etc/inner/KR/2026/09/03/AKR20260903044800064_02_i_P4.jpg",
+      "image_local_path": "",
+      "image_delivery": "publisher-hotlink"
+    },
+    {
+      "name": "르시스 · 럭키 클로젯",
+      "region": "KR",
+      "source_url": "https://www.campaigninsight.co.kr/news/articleView.html?idxno=8440",
+      "image_source_url": "https://cdn.campaigninsight.co.kr/news/photo/202612/8440_10970_1117.jpg",
+      "image_local_path": "2027-01-01-resis.jpg",
+      "image_delivery": "attributed-local"
+    },
+    {
+      "name": "Shake Shack · Innovation Kitchen",
+      "region": "GLOBAL",
+      "source_url": "https://sproutsocial.com/insights/future-of-social-media/",
+      "image_source_url": "https://media.sproutsocial.com/uploads/2026/12/Shake-Shack-Instagram-post.jpeg",
+      "image_local_path": "2027-01-01-shake-shack.jpg",
+      "image_delivery": "attributed-local"
+    },
+    {
+      "name": "Helsinki Airport · Emotional Baggage Drop",
+      "region": "GLOBAL",
+      "source_url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63954",
+      "image_source_url": "https://cdn.the-pr.co.kr/news/photo/202612/63954_97671_511.jpeg",
+      "image_local_path": "2027-01-01-helsinki-airport.jpg",
+      "image_delivery": "attributed-local"
+    }
+  ]
+}
