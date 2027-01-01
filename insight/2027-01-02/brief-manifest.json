@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "title": "참여의 이유를 설계하고, 성과는 근거로 확인하다",
+  "html": "index.html",
+  "published_url": "https://vidavida1970.github.io/MKT_Brief/insight/2027-01-02/",
+  "og_image_path": "hero-2027-01-02-v1.png",
+  "og_image_url": "https://vidavida1970.github.io/MKT_Brief/insight/2027-01-02/hero-2027-01-02-v1.png",
+  "cases": [
+    {
+      "name": "양양군 · 신년 인사 상황극",
+      "region": "KR",
+      "source_url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299312",
+      "image_source_url": "https://ojsfile.ohmynews.com/STD_IMG_FILE/2027/0101/IE003718187_STD.jpg",
+      "image_local_path": "",
+      "image_delivery": "publisher-hotlink"
+    },
+    {
+      "name": "사랑의열매 · 기부 자판기",
+      "region": "KR",
+      "source_url": "https://www.chosun.com/national/weekend/2027/01/02/BK7BMBYCOFEOZEJANUF4UXJXCQ/",
+      "image_source_url": "https://www.chosun.com/resizer/v2/3BWD2JE2PJGKXL7EPSABZ4ZA2U.jpg?auth=2f2d522f79ee30629e40851b98f316cce40624693fb4c20ad42286a18e7bec1b&width=1200&height=630&smart=true",
+      "image_local_path": "",
+      "image_delivery": "publisher-hotlink"
+    },
+    {
+      "name": "아이파크몰 · 만두기 24시 사우나",
+      "region": "KR",
+      "source_url": "https://www.hankyung.com/article/202701014907i",
+      "image_source_url": "https://img.hankyung.com/photo/202701/01.46903570.1.jpg",
+      "image_local_path": "",
+      "image_delivery": "publisher-hotlink"
+    },
+    {
+      "name": "서울시 · 해치 × 쥬만지",
+      "region": "KR",
+      "source_url": "https://www.ikbn.news/news/article.html?no=219442",
+      "image_source_url": "https://www.ikbn.news/data/photos/20261253/art_1798611187169_9b6333.jpg",
+      "image_local_path": "",
+      "image_delivery": "publisher-hotlink"
+    },
+    {
+      "name": "Spotify · 2026 Wrapped",
+      "region": "GLOBAL",
+      "source_url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+      "image_source_url": "https://storage.googleapis.com/pr-newsroom-wp/1/2026/wrapped/2p6wy7n9/2.Beat-G.jpg",
+      "image_local_path": "",
+      "image_delivery": "publisher-hotlink"
+    }
+  ]
+}
